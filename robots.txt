@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://linkversetechnologies.com/sitemap.xml
